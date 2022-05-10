@@ -9,8 +9,8 @@
 สามารถ Clone ไปเพื่อ test api ของตัวโปรเจค
 
 Project นี้ 
-ใช้ Vue js Express.js Node.js
-ใช้ MongoDB เป็น Database
-ใช้ VsCode ในการเขียนโค้ด
+- ใช้ Vue js Express.js Node.js
+- ใช้ MongoDB เป็น Database
+- ใช้ VsCode ในการเขียนโค้ด
 
 ในส่วน Docker ติดปัญหาตรงที่ window 10 Home รัน docker ไม่ได้
